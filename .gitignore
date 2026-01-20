@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+pip-log.txt
+
+.pytest_cache/
+coverage.xml
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+.env
+.env.*
+
+.ipynb_checkpoints/
+
+*.log
+
+# Ignore local dataset backups
+# Uncomment if you don't want to include CSV datasets in repo
+# *.csv
